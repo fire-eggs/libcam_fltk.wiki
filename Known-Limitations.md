@@ -19,3 +19,6 @@ If you move the Preview Window off the left edge of the screen, on next executio
 
 Changing the Preview Window size in the Settings tab may re-position the Preview Window. It is suggested to select the size first, then move the Preview Window to your desired location.
 
+**Window Sizes**
+
+Periodically, libcam_fltk's windows have gone crazy and resized themselves to be bigger than the screen. The known cure is to delete the preferences file. That can be found in `/home/pi/.config/fire-eggs` [assuming your user name is `pi`].
