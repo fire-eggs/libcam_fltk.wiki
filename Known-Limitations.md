@@ -1,0 +1,14 @@
+The following are the limitations / issues known to exist in V0.5:
+
+**Limits of Destination Folders**
+
+The default location for image destination is `/home/pi/Pictures`. If you've set up a different username on your Pi, that directory won't exist. The capture / timelapse processes are not smart about the destination directory and will fail attempting to write to a directory that doesn't exist.
+
+It is possible to type into the directory picker dialog, but the directory is not created.
+
+**Preview Window position**
+
+If you move the Preview Window off the left edge of the screen, on next execution of libcam_fltk, the Preview Window will be re-positioned on top of the main window.
+
+Changing the Preview Window size in the Settings tab may re-position the Preview Window. It is suggested to select the size first, then move the Preview Window to your desired location.
+
