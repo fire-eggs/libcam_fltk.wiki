@@ -1,5 +1,12 @@
 The following are the limitations / issues known to exist in V0.5:
 
+**Libcamera Version**
+
+libcam_fltk is confirmed to work with the March 3, 2022 version of libcamera. You will want to confirm you have the necessary version, via `apt search libcamera0`:
+`libcamera0/stable,now 0~git20220303+e68e0f1e-1 arm64 [installed,automatic]`
+
+You can use `sudo apt update` and `sudo apt install libcamera0` to get the latest version of libcamera. Other versions of libcamera may cause libcam_fltk to fail in unexpected fashion. Should a newer version of libcamera be released, I'll try to make a suitable libcam_fltk release to match.
+
 **Limits of Destination Folders**
 
 The default location for image destination is `/home/pi/Pictures`. If you've set up a different username on your Pi, that directory won't exist. The capture / timelapse processes are not smart about the destination directory and will fail attempting to write to a directory that doesn't exist.
