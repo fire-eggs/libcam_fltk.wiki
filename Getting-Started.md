@@ -3,14 +3,9 @@
 1. Download the release archive to a directory on your Raspberry Pi.
 2. Extract the archive in said directory.
 3. Open a terminal window in said directory.
-4. Make sure `libcam_fltk` is executable:
-```
-chmod +x ./libcam_fltk
-```
-5. Run libcam_fltk:
-```
-./libcam_fltk
-```
+4. Execute `sudo ./install.sh`.
+
+`libcam_fltk` will now be available via the `Other` menu in the Raspberry Pi Start menu. The `Other` menu may not appear right away: try logging out and logging in to force the menu to refresh.
 
 **Requirements**
 
