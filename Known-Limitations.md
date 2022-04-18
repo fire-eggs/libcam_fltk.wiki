@@ -1,5 +1,10 @@
 The following are the limitations / issues known to exist in V0.5:
 
+**Run the Program only Once!**
+
+If you run libcam_fltk more than once, the programs 'freeze', and cannot easily be stopped. It may be necessary
+to reboot your Pi to recover.
+
 **Libcamera Version**
 
 libcam_fltk is confirmed to work with the March 3, 2022 version of libcamera. You will want to confirm you have the necessary version, via `apt search libcamera0`:
