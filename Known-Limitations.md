@@ -1,4 +1,4 @@
-The following are the limitations / issues known to exist in V0.5:
+The following are the limitations / issues known to exist in V0.5. 
 
 **Run the Program only Once!**
 
@@ -27,3 +27,8 @@ Changing the Preview Window size in the Settings tab may re-position the Preview
 **Window Sizes**
 
 Periodically, libcam_fltk's windows have gone crazy and resized themselves to be bigger than the screen. The known cure is to delete the preferences file. That can be found in `/home/pi/.config/fire-eggs` [assuming your user name is `pi`].
+
+**Error Handling**
+
+The current level of error handling is quite limited. libcam_fltk is unlikely to recover gracefully from error situations such as a missing
+camera; failure to access the camera; file and folder write errors; and so on.
