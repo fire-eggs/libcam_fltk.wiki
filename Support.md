@@ -10,8 +10,4 @@ I'm not accepting feature requests. This software works for me and the current l
 
 Issues are not currently accepted. Valid pull requests are welcome.
 
-
-
-The software is free, support is not.
-
-Post questions, problems in Discussions. Problems should include the config file and log.
+Post questions, problems in Discussions. Problems should include the config file and log. The log file can be found in `/tmp`; the config file is in `~/.fltk/libcam_fltk.prefs`.
